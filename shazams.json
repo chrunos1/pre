@@ -4,7 +4,7 @@
   "track": "https://tititi-tan.vercel.app/track",
   "none": "https://tititi-tan.vercel.app/track_dl",
   "match": "https://match-brown.vercel.app/convert?url=",
-  "search": "https://tecuts-doll.hf.space/search?query=",
+  "search": "https://api.tecuts.com/search?query=",
   "qob": "https://chrunos.top/api/qobuz/download/",
   "token": "ak_4430c4405da2e71d0f5180380dbd497295a0360e",
   "date": "Aug, 21 2026"
