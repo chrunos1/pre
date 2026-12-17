@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "api": "https://tecuts-adoll.hf.space/api/task/apple",
-  "status": "https://tecuts-adoll.hf.space/api/status/",
+  "api": "https://api.tecuts.com/x7k2m9vq/api/task/apple",
+  "status": "https://api.tecuts.com/x7k2m9vq/api/status/",
   "url": "https://chrunos.com/premium-shortcuts/",
   "notes": "Fix errors.",
   "release": "Oct 4, 2026"
